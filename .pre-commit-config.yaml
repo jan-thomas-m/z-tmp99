@@ -113,21 +113,21 @@ repos:
       - id: codespell
 
   - repo: https://github.com/crate-ci/typos
-    rev: 530a344fe896d73d3051f14d9985d10463c95fba  # frozen: v1.53.0
+    rev: ac9205aa5fb2a3f132f5f4eeccb0085667fb9f61  # frozen: varcon-core-v5.0.8
     hooks:
       # Settings in _typos.toml. Report only: the hook default (--write-changes) would rewrite files.
       - id: typos
         args: [--force-exclude]
 
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: 30de585c7ffa37640fa93b739f9cb442bbaad235  # frozen: v10.5.0
+    rev: 511d45e2dfb5339e0f29567751f0e5aca69336ae  # frozen: v10.7.0
     hooks:
       # Settings and the project word list in cspell.json.
       - id: cspell
         args: ['--config', '.cspell.json']
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
+    rev: 38633d9dcfcefeec97cfd6ca7d3466f08dd696d4  # frozen: v0.17.7
     hooks:
       - id: ruff-check
 
@@ -165,7 +165,7 @@ repos:
           - https://raw.githubusercontent.com/DavidAnson/markdownlint-cli2/main/schema/markdownlint-cli2-config-schema.json
 
   - repo: https://github.com/jdx/jactionlint
-    rev: 78d575f30adb2ba976bff105df28d1c152f2b14e  # frozen: v2.7.1
+    rev: a802612e0846e690cda57bfdd3113b53cf4683a2  # frozen: v2.7.2
     hooks:
       # actionlint fork with extra security and policy rules; this variant bundles shellcheck, so results match CI.
       - id: jactionlint-shellcheck
