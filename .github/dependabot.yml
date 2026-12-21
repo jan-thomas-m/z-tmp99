@@ -54,7 +54,7 @@ updates:
   #     - "*"
 
   - package-ecosystem: "github-actions"  # zizmor: ignore[dependabot-cooldown] Updates should be available immediately
-    directory: "/.github"
+    directory: "/.github/workflows"
     multi-ecosystem-group: "dbot"
     # schedule:
     #   interval: "daily"
