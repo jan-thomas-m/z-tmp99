@@ -21,9 +21,9 @@ jobs:
       contents: read
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
       - name: verify-lock
-        uses: govuk-one-login/github-actions/utils/verify-actions-lock@82c5c92
+        uses: govuk-one-login/github-actions/utils/verify-actions-lock@jtm/actionlock
