@@ -62,7 +62,7 @@ dependencies:
         repo_id: 259445878
     'govuk-one-login/github-actions@jtm/actionlock':
         ref: 'jtm/actionlock'
-        commit: 'sha1-82c5c9210b8084fc3cb9ae697f268bfa500bb805'
+        commit: 'sha1-e684477e3b7294ddc9c6b7105945575e93df1fe1'
         owner_id: 105353241
         repo_id: 708735427
     'j178/prek-action@v3.1.1':
