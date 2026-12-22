@@ -8,7 +8,6 @@
 [![zizmor](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/zizmor.yml/badge.svg)](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/zizmor.yml)
 [![arbitre](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/arbitre.yml/badge.svg)](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/arbitre.yml)
 
-
 [![simple1](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/simple1.yml/badge.svg)](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/simple1.yml)
 [![simple2](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/simple2.yml/badge.svg)](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/simple2.yml)
 [![simple3](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/simple3.yaml/badge.svg)](https://github.com/jan-thomas-m/z-jtm5/actions/workflows/simple3.yaml)
