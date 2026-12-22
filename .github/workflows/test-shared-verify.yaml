@@ -17,6 +17,8 @@ jobs:
   test-shared-verify:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
     permissions:
       contents: read
     steps:
